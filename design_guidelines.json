@@ -1,0 +1,137 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "E1_Healthcare_System",
+      "archetype": "Soft Utility",
+      "tone": "Professional, Trustworthy, Healing, Modern",
+      "theme_mode": "light"
+    },
+    "typography": {
+      "fonts": {
+        "heading": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "weights": {
+        "heading": "600 (SemiBold) or 500 (Medium) - Avoid Bold for a softer look",
+        "body": "400 (Regular)",
+        "strong": "600 (SemiBold)"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-6xl tracking-tight leading-tight",
+        "h2": "text-3xl md:text-4xl tracking-tight",
+        "h3": "text-2xl md:text-3xl tracking-normal",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed text-muted-foreground",
+        "caption": "text-sm text-muted-foreground tracking-wide uppercase"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0F766E",
+          "foreground": "#FFFFFF",
+          "description": "Deep Teal - Trust and Professionalism"
+        },
+        "secondary": {
+          "DEFAULT": "#F0FDFA",
+          "foreground": "#0F766E",
+          "description": "Mint/Sage Tint - Healing and Calm"
+        },
+        "accent": {
+          "DEFAULT": "#F43F5E",
+          "foreground": "#FFFFFF",
+          "description": "Soft Rose/Coral - Warmth and Urgency (CTAs)"
+        },
+        "background": {
+          "DEFAULT": "#FFFFFF",
+          "alt": "#F8FAFC"
+        },
+        "muted": {
+          "DEFAULT": "#F1F5F9",
+          "foreground": "#64748B"
+        },
+        "border": "#E2E8F0"
+      },
+      "gradients": {
+        "hero": "bg-gradient-to-br from-teal-50 via-white to-blue-50",
+        "card_hover": "hover:bg-gradient-to-br hover:from-white hover:to-teal-50/50"
+      }
+    },
+    "layout": {
+      "spacing": {
+        "container_padding": "px-6 md:px-12 lg:px-24",
+        "section_gap": "py-20 md:py-32",
+        "element_gap": "gap-6 md:gap-8"
+      },
+      "grids": {
+        "marketing": {
+          "name": "The Tetris Grid",
+          "class": "grid grid-cols-1 md:grid-cols-12 gap-8",
+          "usage": "Use for Services, Doctors, and Gallery sections. Mix col-span-4, col-span-6, and col-span-8."
+        },
+        "dashboard": {
+          "name": "The Control Room",
+          "class": "grid grid-cols-1 md:grid-cols-4 gap-6",
+          "usage": "Use for Admin Dashboard. Dense, information-heavy."
+        }
+      },
+      "radius": {
+        "default": "rounded-xl",
+        "button": "rounded-full",
+        "card": "rounded-2xl"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/20 transition-all hover:-translate-y-0.5",
+        "secondary": "bg-white text-primary border border-input hover:bg-secondary/50 hover:text-primary shadow-sm",
+        "ghost": "hover:bg-secondary/50 hover:text-primary"
+      },
+      "cards": {
+        "marketing": "bg-white border border-border/50 shadow-sm hover:shadow-xl hover:shadow-teal-900/5 transition-all duration-300 group",
+        "dashboard": "bg-white border border-border shadow-sm"
+      },
+      "inputs": {
+        "style": "bg-white border-border focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all rounded-lg h-12"
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": "backdrop-blur-xl bg-white/80 border-b border-white/20",
+      "shadows": {
+        "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+        "glow": "shadow-[0_0_20px_rgba(15,118,110,0.15)]"
+      },
+      "textures": "Use subtle noise overlay on hero sections if possible, or keep clean for medical sterility."
+    },
+    "assets": {
+      "images": {
+        "hero_bg": "https://images.unsplash.com/photo-1597807037496-c56a1d8bc29a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBob3NwaXRhbCUyMGJ1aWxkaW5nJTIwZXh0ZXJpb3IlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY2Njc2MzUxfDA&ixlib=rb-4.1.0&q=85",
+        "ward_room": "https://images.pexels.com/photos/7789647/pexels-photo-7789647.jpeg",
+        "doctor_team": "https://images.pexels.com/photos/7465698/pexels-photo-7465698.jpeg",
+        "reception": "https://images.unsplash.com/photo-1764885517847-79d62138cc58?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBob3NwaXRhbCUyMGJ1aWxkaW5nJTIwZXh0ZXJpb3IlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY2Njc2MzUxfDA&ixlib=rb-4.1.0&q=85",
+        "logo_placeholder": "https://placehold.co/200x50?text=Hospital+Logo"
+      },
+      "icons": "Use Lucide React icons. Prefer rounded variants where possible."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. THEME: Enforce a LIGHT THEME. Medical websites must feel clean and sterile. Do not use dark mode by default.",
+    "2. NAVIGATION: Create a sticky header with 'Glassmorphism' effect. Links: Home, About, Services, Doctors, Contact. CTA: 'Book Appointment' (Pill shape).",
+    "3. HERO SECTION: Split layout or Centered with high-quality background image (hero_bg). Headline must be large (text-5xl+) and emotional (e.g., 'Healing with Human Touch').",
+    "4. FORMS: Patient Registration and Appointment forms must be clean. Use 'shadcn/ui' Form components. Add 'data-testid' to all inputs.",
+    "5. ADMIN DASHBOARD: Use a Sidebar layout. The dashboard grid should be dense ('Control Room' grid). Use Charts for 'Patients per Month' or 'Revenue'.",
+    "6. GALLERY: Use a Masonry or 'Tetris' grid for the Wards/Rooms gallery. Do not use a simple equal-height grid.",
+    "7. PAYMENT: Integrate Razorpay UI mockups or actual integration steps. The checkout page must be simple and distraction-free.",
+    "8. ACCESSIBILITY: Ensure all text has sufficient contrast (Teal on White is good). Use semantic HTML.",
+    "9. ANIMATION: Add 'framer-motion' for smooth page transitions and scroll reveals. Do not over-animate; keep it professional.",
+    "10. DATA-TESTID: MANDATORY. Every button, input, and link must have a 'data-testid' attribute (e.g., 'book-appointment-btn', 'patient-name-input')."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop': Do not use generic centered layouts everywhere.",
+    "Use 2-3x more spacing than typical designs.",
+    "Never use 'Inter' for Headings. Use 'Manrope'.",
+    "Interactive elements must have hover states.",
+    "Use 'sonner' for toast notifications."
+  ]
+}
